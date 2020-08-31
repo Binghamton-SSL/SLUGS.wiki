@@ -1,6 +1,6 @@
 ![logo](https://user-images.githubusercontent.com/10392896/84961689-f1870580-b0d2-11ea-8e4a-c66a094ed30c.png)
 # Welcome to the SLUGS documentation!
-SLUGS (SeLecive User Grouping System) is a webapp that BSSL will use to manage employees, shows, and general managerial tasks. The goal of this custom built software is to make all of our jobs easier. 
+SLUGS (Sound and Lights User Grouping System) is a webapp that BSSL will use to manage employees, shows, and general managerial tasks. The goal of this custom built software is to make all of our jobs easier. 
 
 **If there is anything you think should be a part of slugs, let us know! You can either reach out to the Sysadmin directly (currently [Joe Babbitt](mailto:slugs@joebabbitt.com)) or [email management](mailto:bssl@binghamtonsa.org).** 
 
