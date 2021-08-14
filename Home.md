@@ -17,7 +17,7 @@ SLUGS is a closed system accessible anywhere for registered employees at [slugs.
 * [An overview of "Showview"](An-overview-of-"Showview")
 * [Filling out and submitting a "Day of Show" / "Showview" for Engineers](Filling-out-and-submitting-a-"Day-of-Show"---"Showview"-for-Engineers)
 #### Employee Resources 
-* [I forgot my password](Updating-your-Info#i-forgot-my-password)
-* [Updating your Info](Updating-your-Info)
+* [I forgot my password]("You"-Page#i-forgot-my-password)
+* ["You" Page]("You"-Page)
 * [Training](Training)
-* Payroll (Coming soon!)
+* [Payroll]("You"-Page#online-paystub)
