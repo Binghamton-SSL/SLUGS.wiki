@@ -12,4 +12,4 @@
 * [I forgot my password](Updating-your-Info#i-forgot-my-password)
 * ["You" page]("You"-Page)
 * [Training](Training)
-* [Payroll]("You" page)
+* [Payroll]("You"-Page)
