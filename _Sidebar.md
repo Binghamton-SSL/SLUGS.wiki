@@ -10,6 +10,6 @@
 * [Filling out and submitting a "Day of Show" / "Showview" for Engineers](Filling-out-and-submitting-a-"Day-of-Show"---"Showview"-for-Engineers)
 #### Employee Resources 
 * [I forgot my password](Updating-your-Info#i-forgot-my-password)
-* [Updating your Info](Updating-your-Info)
+* ["You" page]("You"-Page)
 * [Training](Training)
 * Payroll (Coming soon!)
