@@ -4,7 +4,7 @@ View the video version of this article:
 ## Welcome!
 We're glad to have you here at BSSL! If you haven't read the overview, SLUGS is our custom online system we use for managing employees and shows. Before we show you how to use the system, we're going to need to get you an account. 
 
-1. Head to our [Onboarding page](https://slugs.bssl.binghamtonsa.org/user/onboard) and fill out your details. <br> **If you get an error when accessing the page, we probably weren't expecting your arrival, Our bad 😞! [Shoot us an email](mailto:bssl@binghamtonsa.org) and we'll be sure to enable the form**
+1. Head to our [Onboarding page](https://slugs.bssl.binghamtonsa.org/employee/onboard) and fill out your details. <br> **If you get an error when accessing the page, we probably weren't expecting your arrival, Our bad 😞! [Shoot us an email](mailto:bssl@binghamtonsa.org) and we'll be sure to enable the form**
 2. A manager will get in touch with you once your account has been verified and set up. Behind the scenes we check all the applications to make sure they're legit BSSL employees and do some setup on our end.
 
 Read on once you're account has been activated!
