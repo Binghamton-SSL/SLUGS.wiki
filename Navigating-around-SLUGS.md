@@ -20,6 +20,6 @@ This section will list the last 5 shows you worked. Click on a show to go to the
 ### Shows
 This page will show you all of the shows that are available on SLUGS and allow you to access the "Showview" for each of these events.
 ### Training
-This page provides access to all of our training documents and will allow employees to sign up for training sessions in the future.
-### User 
-This page allows the employee to change their information and password. In the future this will also host payroll information.
+This page provides access to all of our training documents and allows for employees to request and sign up for training.
+### You 
+This page allows the employee to change their information and password. This page also acts as an online paystub where you can see what shifts you worked and how much you made.
